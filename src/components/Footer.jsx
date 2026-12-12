@@ -5,7 +5,7 @@ function Footer() {
         <div className="text-center md:text-left">
           <h3 className="text-xl sm:text-2xl mb-3 sm:mb-4 text-primary">Praveenkumar C</h3>
           <p className="text-gray-400 leading-relaxed text-sm sm:text-base">
-            MERN Stack Developer passionate about creating innovative web solutions
+            MERN Stack Developer passionate about <br />creating innovative web solutions
           </p>
         </div>
         
